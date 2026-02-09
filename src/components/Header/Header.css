@@ -1,0 +1,44 @@
+.navbar {
+    background-color: #333;
+    position: relative;
+    z-index: 999;
+}
+
+.navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+background: black;
+}
+
+.navbar li {
+    display: inline-block;
+}
+
+.navbar li a {
+    color: white;
+    display: block;
+    padding: 5px 5px;
+    text-decoration: none;
+}
+
+/*Dessa klasser hanterar hur vår dropdownlista skall fungera och se ut*/
+.navbar ul ul {
+    position: absolute;
+    top: 100%;
+    display: none;
+}
+
+/*Här är styling hur en listrad i dropdownlistan skall se ut*/
+.navbar ul ul li {
+    display: block;
+}
+/*Detta är hur effekten skall vara när vi drar med musen över en rad i dropdownlistan*/
+.navbar li:hover ul {
+    display: block;
+}
+
+
+.navbar ul ul li a:hover {
+    background-color: #555;
+}
